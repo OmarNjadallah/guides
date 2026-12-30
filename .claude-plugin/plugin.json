@@ -1,0 +1,9 @@
+{
+  "name": "improve",
+  "version": "1.0.0",
+  "description": "Make any app better in small rounds: improve the UI, repair real faults, suggest what is next. Sets itself up the first time.",
+  "author": { "name": "OmarNjadallah" },
+  "repository": "https://github.com/OmarNjadallah/guides",
+  "license": "MIT",
+  "keywords": ["ui", "code-quality", "testing", "self-improving"]
+}

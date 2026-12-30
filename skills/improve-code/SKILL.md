@@ -7,7 +7,7 @@ description: "Find a real fault or weak spot in an app, prove it, repair it with
 
 A round finds real faults, repairs the few that matter, and proves it. The person steers: they decide what the app does and what gets released.
 
-If the project has no `.improve/` folder, use the skill `improve-setup` first. If `.improve/STOP` exists, stop.
+If the project has no `.improve/` folder, do the skill `improve-setup` now, without asking, and then go on with this round. If `.improve/STOP` exists, stop.
 
 ## Spend tokens where they count
 - No new commits, errors, comments or numbers since "Last code round" in `.improve/log.md`: say so in one line and end.

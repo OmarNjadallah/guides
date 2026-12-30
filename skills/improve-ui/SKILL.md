@@ -7,7 +7,7 @@ description: "Run one small round that makes an app's interface better: check, l
 
 One round makes a few things better and leaves nothing worse. Polish and removal only: a new feature is a suggestion, not part of a round.
 
-If the project has no `.improve/` folder, use the skill `improve-setup` first. If `.improve/STOP` exists, stop.
+If the project has no `.improve/` folder, do the skill `improve-setup` now, without asking, and then go on with this round. If `.improve/STOP` exists, stop.
 
 ## Spend tokens where they count
 - Nothing changed since "Last UI round" in `.improve/log.md` and no new comments: say so in one line and end.
@@ -17,7 +17,7 @@ If the project has no `.improve/` folder, use the skill `improve-setup` first. I
 
 ## 1. Choose
 1. Read `.improve/TASTE.md`, the log, and open comments from the person. Their own comments come first.
-2. Start the app with sample data. Run `node tools/ui-check.mjs`, or name the pages: `node tools/ui-check.mjs .improve/pictures front,orders`.
+2. Start the app with sample data. Run `node .improve/ui-check.mjs`, or name the pages: `node .improve/ui-check.mjs .improve/pictures front,orders`.
 3. Look at the pictures of those pages, phone first, then computer, in each language. The script finds what is wide, cut, covered or uneven. Only looking finds the rest:
    - Can I tell in five seconds what this page is for and what to press?
    - Is something people need out of sight, or its result out of sight after a press?
