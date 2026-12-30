@@ -7,7 +7,7 @@ description: "Run one small round that makes an app's interface better: check, l
 
 One round makes a few things better and leaves nothing worse. Polish and removal only: a new feature is a suggestion, not part of a round.
 
-If the project has no `.improve/` folder, do the skill `improve-setup` now, without asking, and then go on with this round. If `.improve/STOP` exists, stop.
+If the project has no `.improve/` folder, do the skill `improve-setup` now, without asking, and then go on with this round. If you don't have that skill, its text is at https://raw.githubusercontent.com/OmarNjadallah/guides/main/skills/improve-setup/SKILL.md. If `.improve/STOP` exists, stop.
 
 ## Spend tokens where they count
 - Nothing changed since "Last UI round" in `.improve/log.md` and no new comments: say so in one line and end.
@@ -43,7 +43,7 @@ If the project has no `.improve/` folder, do the skill `improve-setup` now, with
 If a repair did not make it better, take it out.
 
 ## 4. Hand over
-- Commit in small steps on a branch, or as the project's CLAUDE.md says. Releasing needs the person's yes unless they gave it up.
+- Commit in small steps on a branch, or as the project's instructions file says. Releasing needs the person's yes unless they gave it up.
 - Update the log: the commit, what changed and why, what was left alone on purpose.
 - Tell the person in under 80 words what is better for whom, with one before and after picture if it helps, then at most two suggestions.
 - When they like something or send it back, write it in `.improve/TASTE.md` the same turn, with their reason in their words. This is how the rounds get better.

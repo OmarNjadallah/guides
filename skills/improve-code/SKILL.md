@@ -7,7 +7,7 @@ description: "Find a real fault or weak spot in an app, prove it, repair it with
 
 A round finds real faults, repairs the few that matter, and proves it. The person steers: they decide what the app does and what gets released.
 
-If the project has no `.improve/` folder, do the skill `improve-setup` now, without asking, and then go on with this round. If `.improve/STOP` exists, stop.
+If the project has no `.improve/` folder, do the skill `improve-setup` now, without asking, and then go on with this round. If you don't have that skill, its text is at https://raw.githubusercontent.com/OmarNjadallah/guides/main/skills/improve-setup/SKILL.md. If `.improve/STOP` exists, stop.
 
 ## Spend tokens where they count
 - No new commits, errors, comments or numbers since "Last code round" in `.improve/log.md`: say so in one line and end.
@@ -30,7 +30,7 @@ Pick at most three, by who is hurt and how badly: lost data or money, then secur
 5. If the repair is bigger than the fault, make it a suggestion.
 
 ## 3. Check it, as someone who didn't write it
-Match this to the risk. A small repair: read your own difference once more as a stranger and try it. Sign-in, money, private data, or a change to the database: a fresh agent that gets the commit and these questions, not your opinion. This is the one place a round may start an agent by itself.
+Match this to the risk. A small repair: read your own difference once more as a stranger and try it. Sign-in, money, private data, or a change to the database: a fresh agent, or a new session, that gets the commit and these questions, not your opinion. Apart from testers, this is the one place a round may start an agent by itself.
 - **People:** who does this touch, and does it work for them in the running app, also when they do it wrong, twice, or on a phone?
 - **Security:** for each new address, form or link: who can call it, whose data does it give, what happens with somebody else's id, or with odd text?
 - **Approve:** what could go wrong for someone using the app right now? Can we go back? Does it change how the app works without the person having asked?
