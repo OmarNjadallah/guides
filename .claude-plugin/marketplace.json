@@ -3,6 +3,6 @@
   "description": "Things that worked, written down so that others can use them.",
   "owner": { "name": "OmarNjadallah" },
   "plugins": [
-    { "name": "improve", "source": "./", "description": "Make any app better in small rounds: improve the UI, repair real faults, suggest what is next." }
+    { "name": "improve", "source": "./", "description": "Make any app better in small rounds: improve the UI, repair real faults, suggest what is next, and comment on any page by pressing it." }
   ]
 }

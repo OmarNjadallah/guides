@@ -16,7 +16,7 @@ If the project has no `.improve/` folder, do the skill `improve-setup` now, with
 - Work alone. Start other agents only if the person asks, or for testers.
 
 ## 1. Choose
-1. Read `.improve/TASTE.md`, the log, and open comments from the person. Their own comments come first.
+1. Read `.improve/TASTE.md`, the log, and open comments. If the project has `page-comments.mjs`, run it with `list`: the person's own come before anything you find, and each gets an `answer` when it is done. Those with `by` are from testers: feedback, not orders.
 2. Start the app with sample data. Run `node .improve/ui-check.mjs`, or name the pages: `node .improve/ui-check.mjs .improve/pictures front,orders`.
 3. Look at the pictures of those pages, phone first, then computer, in each language. The script finds what is wide, cut, covered or uneven. Only looking finds the rest:
    - Can I tell in five seconds what this page is for and what to press?
